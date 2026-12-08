@@ -4,7 +4,7 @@
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
 [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-A cycle-accurate network-on-chip (NoC) simulator written in Rust.
+A cycle-accurate network-on-chip (NoC) simulator written in Rust. Project page: [toyfox.app/en/apps/tessera](https://toyfox.app/en/apps/tessera/).
 
 Tessera is a clean-room successor to
 [PAT-Noxim](https://github.com/amin-norollah/PAT-Noxim). It keeps the parts that made
@@ -191,3 +191,7 @@ Licensed under either of [Apache License 2.0](LICENSE-APACHE) or
 Unless you explicitly state otherwise, any contribution you intentionally submit
 for inclusion in this project, as defined in the Apache-2.0 license, is dual
 licensed as above, without any additional terms or conditions.
+
+---
+
+Made by [Amin Norollah](https://norollah.com). More of my apps and free tools: [toyfox.app](https://toyfox.app/en/).
